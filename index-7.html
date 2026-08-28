@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Little Stars Babysitting</title>
+<meta name="description" content="Caring, reliable and flexible babysitting for families.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#243044;background:#fffaf7;line-height:1.6}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee}
+.logo{font-size:1.4rem;font-weight:800;color:#e77d9b}.links{display:flex;gap:22px}.links a:hover{color:#e77d9b}
+.menu{display:none;font-size:1.6rem;cursor:pointer}
+.btn{display:inline-block;background:#e77d9b;color:#fff;padding:13px 24px;border:0;border-radius:30px;font-weight:bold;cursor:pointer}
+.hero{min-height:620px;padding:80px 7%;display:flex;align-items:center;background:linear-gradient(135deg,#fff0f4,#fff9e9)}
+.hero-content{max-width:680px}.badge{display:inline-block;background:#fff;padding:8px 16px;border-radius:20px;color:#d96787;font-weight:bold;margin-bottom:20px}
+h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.05;margin-bottom:24px}h1 span{color:#e77d9b}
+.hero p{font-size:1.15rem;color:#5d6675;max-width:600px;margin-bottom:28px}.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.light{background:#fff;color:#e77d9b;border:2px solid #f1b5c5}
+section{padding:80px 7%}.heading{text-align:center;max-width:700px;margin:0 auto 45px}.heading h2{font-size:2.5rem;margin-bottom:10px}.heading p{color:#697384}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-art{background:#ffe9ef;border-radius:35px;padding:55px;text-align:center;font-size:5rem}.about-text p{color:#687384;margin-bottom:18px}.about-text h2{font-size:2.5rem;margin-bottom:18px}
+.white{background:#fff}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fffaf7;padding:28px;border-radius:24px;border:1px solid #f1e5e1}.card .icon{font-size:2.4rem;margin-bottom:10px}.card p{color:#707887}
+.why{background:#f9edf1}.whygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.whyitem{background:#fff;padding:25px;border-radius:20px;text-align:center}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:auto}.price{background:#fff;padding:32px;border-radius:26px;text-align:center;border:1px solid #eee}.price.featured{border:3px solid #e77d9b}.amount{font-size:2.1rem;font-weight:bold;color:#e77d9b;margin:12px}
+details{background:#fff;margin:10px auto;padding:18px 22px;border-radius:14px;border:1px solid #eee;max-width:850px}summary{font-weight:bold;cursor:pointer}details p{margin-top:10px;color:#697384}
+.booking{background:linear-gradient(135deg,#fff0f4,#fff8df)}form{max-width:850px;margin:auto;background:#fff;padding:38px;border-radius:28px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.field{display:flex;flex-direction:column;gap:6px}.full{grid-column:1/-1}input,select,textarea{padding:13px;border:1px solid #ddd;border-radius:11px;font:inherit}textarea{min-height:120px;resize:vertical}form .btn{width:100%;margin-top:18px}.message{text-align:center;color:#4d8764;font-weight:bold;margin-top:12px;display:none}
+.contact{text-align:center}.contact-info{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}.contact-item{background:#fff;padding:20px 28px;border-radius:18px;border:1px solid #eee}
+footer{background:#273143;color:#fff;text-align:center;padding:42px 7%}.footerlinks{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:18px}
+footer p{color:#c7ccd5}
+@media(max-width:800px){.links{display:none;position:absolute;top:65px;left:0;width:100%;background:#fff;flex-direction:column;padding:22px}.links.active{display:flex}.menu{display:block}.about,.cards,.prices,.whygrid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.full{grid-column:auto}.price.featured{border-width:2px}section{padding:60px 6%}}
+</style>
+</head>
+<body>
+<nav>
+<a class="logo" href="#home">⭐ Little Stars</a>
+<div class="menu" onclick="document.querySelector('.links').classList.toggle('active')">☰</div>
+<div class="links">
+<a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#booking">Booking</a><a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="badge">💗 Caring • Reliable • Family-focused</div>
+<h1>Caring for your <span>little stars</span>, one smile at a time.</h1>
+<p>Safe, caring and reliable babysitting for babies, toddlers and children. Flexible childcare designed around your family.</p>
+<div class="buttons"><a class="btn" href="#booking">Book a Babysitter</a><a class="btn light" href="#services">Our Services</a></div>
+</div>
+</section>
+
+<section id="about">
+<div class="about">
+<div class="about-art">👩‍🍼<br>💗👶</div>
+<div class="about-text">
+<h2>Childcare you can feel good about.</h2>
+<p>At Little Stars Babysitting, we believe every child deserves patient, attentive and caring supervision.</p>
+<p>Whether you need a few hours of help, an evening out, regular childcare or support during a special event, we're here to make life easier for parents.</p>
+<a class="btn" href="#booking">Request a Booking</a>
+</div>
+</div>
+</section>
+
+<section class="white" id="services">
+<div class="heading"><h2>Our Services</h2><p>Flexible childcare for your family's needs.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">👶</div><h3>Infant & Toddler Care</h3><p>Gentle, attentive care for your youngest little ones.</p></div>
+<div class="card"><div class="icon">🎨</div><h3>Play & Activities</h3><p>Games, crafts, reading and creative activities.</p></div>
+<div class="card"><div class="icon">📚</div><h3>Homework Help</h3><p>Helping children stay focused and complete homework.</p></div>
+<div class="card"><div class="icon">🍎</div><h3>Meals & Snacks</h3><p>Simple meals and snacks prepared to your instructions.</p></div>
+<div class="card"><div class="icon">🌙</div><h3>Evening & Bedtime</h3><p>Dinner, bath, stories and bedtime routines.</p></div>
+<div class="card"><div class="icon">🚗</div><h3>School Pickup</h3><p>School or activity pickups can be arranged in advance.</p></div>
+</div>
+</section>
+
+<section class="why">
+<div class="heading"><h2>Why Parents Choose Us</h2><p>Because peace of mind matters.</p></div>
+<div class="whygrid">
+<div class="whyitem">❤️<strong>Caring</strong><p>Children come first.</p></div>
+<div class="whyitem">🛡️<strong>Safety Focused</strong><p>We take wellbeing seriously.</p></div>
+<div class="whyitem">🕐<strong>Flexible</strong><p>Childcare around your schedule.</p></div>
+<div class="whyitem">💬<strong>Reliable</strong><p>Clear communication with parents.</p></div>
+</div>
+</section>
+
+<section id="pricing">
+<div class="heading"><h2>Simple Pricing</h2><p>Starting prices — final quotes depend on your booking.</p></div>
+<div class="prices">
+<div class="price"><h3>Occasional</h3><div class="amount">£15/hr</div><p>For occasional daytime childcare.</p></div>
+<div class="price featured"><h3>Evening</h3><div class="amount">£17/hr</div><p>For date nights and evening care.</p></div>
+<div class="price"><h3>Regular Care</h3><div class="amount">Custom</div><p>Ask about recurring childcare.</p></div>
+</div>
+</section>
+
+<section class="white">
+<div class="heading"><h2>Happy Parents</h2><p>What families have to say.</p></div>
+<div class="cards">
+<div class="card">★★★★★<p>“My children loved their babysitter. I felt completely comfortable knowing they were in good hands.”</p><strong>— Sarah, parent</strong></div>
+<div class="card">★★★★★<p>“Professional, friendly and incredibly caring. We will definitely book again!”</p><strong>— Emma, parent</strong></div>
+<div class="card">★★★★★<p>“The kids had such a great time and communication was excellent.”</p><strong>— James, parent</strong></div>
+</div>
+</section>
+
+<section id="faq">
+<div class="heading"><h2>Frequently Asked Questions</h2><p>Everything parents need to know.</p></div>
+<details><summary>What ages do you look after?</summary><p>Babies, toddlers, young children and school-age children.</p></details>
+<details><summary>Can I book an evening babysitter?</summary><p>Yes. Evening and bedtime babysitting can be arranged.</p></details>
+<details><summary>Can I book regular childcare?</summary><p>Yes. Recurring childcare can be arranged based on availability.</p></details>
+<details><summary>Can you look after more than one child?</summary><p>Yes, depending on ages, needs and babysitter availability.</p></details>
+<details><summary>How far in advance should I book?</summary><p>Advance booking is recommended, especially for weekends and special occasions.</p></details>
+</section>
+
+<section class="booking" id="booking">
+<div class="heading"><h2>Book a Babysitter 📅</h2><p>Send your details and we'll get back to you about your request.</p></div>
+<form id="bookingForm" onsubmit="sendBooking(event)">
+<div class="grid">
+<div class="field"><label>Parent / Guardian Name</label><input required placeholder="Your name"></div>
+<div class="field"><label>Phone Number</label><input type="tel" required placeholder="+44 7460 782272"></div>
+<div class="field"><label>Email Address</label><input type="email" required placeholder="you@example.com"></div>
+<div class="field"><label>Number of Children</label><select required><option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4+</option></select></div>
+<div class="field"><label>Children's Ages</label><input required placeholder="e.g. 2 and 6"></div>
+<div class="field"><label>Date</label><input type="date" required></div>
+<div class="field"><label>Start Time</label><input type="time" required></div>
+<div class="field"><label>End Time</label><input type="time" required></div>
+<div class="field full"><label>Childcare Needs</label><textarea placeholder="Allergies, routines, activities, special requirements, etc."></textarea></div>
+</div>
+<button class="btn" type="submit">REQUEST A BOOKING</button>
+<div class="message" id="message">Thank you! Your request has been recorded on this page.</div>
+</form>
+</section>
+
+<section class="contact" id="contact">
+<div class="heading"><h2>Get In Touch 💗</h2><p>We're here to answer your questions.</p></div>
+<div class="contact-info">
+<div class="contact-item">📱<br><strong>Phone</strong><br><a href="tel:+447460782272">+44 7460 782272</a></div>
+<div class="contact-item">📧<br><strong>Email</strong><br><a href="mailto:Ali786aman11@gmail.com">Ali786aman11@gmail.com</a></div>
+<div class="contact-item">📍<br><strong>Service Area</strong><br>Birmingham</div>
+</div>
+</section>
+
+<footer>
+<div class="logo">⭐ Little Stars Babysitting</div>
+<p>Safe care. Happy children. Happy parents.</p>
+<div class="footerlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#booking">Booking</a><a href="#contact">Contact</a></div>
+<p>© 2026 Little Stars Babysitting. All rights reserved.</p>
+</footer>
+
+<script>
+function sendBooking(e) {
+  e.preventDefault();
+  const form = e.target;
+  const fields = form.querySelectorAll("input, select, textarea");
+  const name = fields[0].value;
+  const phone = fields[1].value;
+  const email = fields[2].value;
+  const children = fields[3].value;
+  const ages = fields[4].value;
+  const date = fields[5].value;
+  const start = fields[6].value;
+  const end = fields[7].value;
+  const needs = fields[8].value;
+
+  const subject = encodeURIComponent("Babysitting Booking Request - " + name);
+  const body = encodeURIComponent(
+    "New babysitting booking request\n\n" +
+    "Parent/Guardian: " + name + "\n" +
+    "Phone: " + phone + "\n" +
+    "Email: " + email + "\n" +
+    "Number of children: " + children + "\n" +
+    "Children's ages: " + ages + "\n" +
+    "Date: " + date + "\n" +
+    "Start time: " + start + "\n" +
+    "End time: " + end + "\n" +
+    "Childcare needs: " + needs
+  );
+
+  window.location.href = "mailto:Ali786aman11@gmail.com?subject=" + subject + "&body=" + body;
+  document.getElementById("message").style.display = "block";
+}
+</script>
+</body>
+</html>
